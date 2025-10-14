@@ -1,6 +1,23 @@
 # 🤖 RodiBot – Tu amigo digital escolar
 
-**RodiBot** es un chatbot escolar diseñado para acompañar emocionalmente a estudiantes de secundaria en temas como bullying, estrés académico, motivación, problemas familiares y seguridad digital. Fue creado como parte de la feria tecnológica del SENA y desarrollado en la Institución Educativa Rodolfo Castro Castro, con enfoque en accesibilidad, empatía y bienestar.
+**RodiBot** es un chatbot escolar diseñado para acompañar emocionalmente a estudiantes de secundaria en temas como bullying, estrés académico, motivación, problemas familiares y seguridad digital. Fue creado como parte de la feria tecnológica del SENA el 24 de Octubre del 2025 y desarrollado en la Institución Educativa Rodolfo Castro Castro, con enfoque en accesibilidad, empatía y bienestar.
+
+![Afiche de RodiBot](https://github.com/Fra46/RodiBot/blob/main/Recursos/Afiche%20RodiBot.jpg)
+
+---
+
+## 📑 Tabla de contenidos
+- [🌟 Propósito](#-propósito)
+- [🛠️ Tecnologías utilizadas](#-tecnologías-utilizadas)
+- [📚 Funcionalidades principales](#-funcionalidades-principales)
+- [📎 Enlace de acceso](#-enlace-de-acceso)
+- [🧠 Documentación incluida](#-documentación-incluida)
+- [🚀 Cómo replicar RodiBot](#-cómo-replicar-rodibot)
+- [🧪 Resultados](#-resultados)
+- [⚠️ Consideraciones éticas](#-consideraciones-éticas)
+- [👤 Autores](#-autores)
+- [🙌 Créditos](#-créditos)
+- [📄 Licencia](#-licencia)
 
 ---
 
@@ -14,7 +31,7 @@ RodiBot nace como respuesta a una necesidad urgente: ofrecer apoyo emocional bá
 
 - **BotPenguin** – Plataforma no-code para construir flujos conversacionales  
 - **Telegram** – Canal de despliegue del bot  
-- **Google Gemini / ChatGPT** – Agente IA para respuestas abiertas  
+- **Google Gemini** – Agente IA para respuestas abiertas  
 - **JSON** – Estructura de guiones conversacionales  
 - **Excel** – Análisis de encuestas estudiantiles  
 - **Word** – Documentación técnica y tutoriales
@@ -50,7 +67,24 @@ Interactúa con RodiBot directamente en Telegram:
 - `Tutorial Claro y Práctico – RodiBot con BotPenguin.docx` – Guía paso a paso para replicar el bot  
 - `Encuesta - RodiBot.xlsx` – Opiniones reales de estudiantes sobre la utilidad del bot  
 - `Agente IA.json` y `Guion 1.json` – Flujos conversacionales y configuración de IA  
+- `Enlace de RodiBot.docx` – QR y acceso directo  
 - `Afiche promocional` – Imagen visual para difusión del proyecto
+
+### 📽️ Videos
+
+- [Vídeo tutorial RodiBot (Flujo normal)](https://drive.google.com/file/d/1naUmHqPCOKiY7uTd_UyfVkkY1eNIylGF/view?usp=sharing)
+- [Vídeo tutorial RodiBot (Agente IA)](https://drive.google.com/file/d/1zwscqab74kKhZOHojLGrcGXYyroOAYCU/view?usp=sharing)
+
+---
+
+## 🚀 Cómo replicar RodiBot
+
+1. Crea una cuenta en [BotPenguin](https://botpenguin.com)  
+2. Sigue el tutorial incluido en `Tutorial Claro y Práctico – RodiBot.docx`  
+3. Carga los flujos conversacionales desde los archivos JSON  
+4. Personaliza el avatar, menú y respuestas  
+5. Conecta el bot a Telegram usando el enlace generado  
+6. Prueba el bot con estudiantes y ajusta según retroalimentación
 
 ---
 
@@ -59,13 +93,14 @@ Interactúa con RodiBot directamente en Telegram:
 - Bot funcional probado con estudiantes de secundaria  
 - Alta aceptación en encuestas: 100% considera que cumple con el propósito del proyecto  
 - Participación en feria tecnológica del SENA  
-- Material replicable para otras instituciones educativas
+- Material replicable para otras instituciones educativas  
+- Afiche, QR y video demostrativo listos para divulgación
 
 ---
 
 ## ⚠️ Consideraciones éticas
 
-RodiBot no solicita datos personales sensibles ni reemplaza la labor de orientadores o psicólogos. En casos delicados, siempre redirige al estudiante hacia adultos de confianza o líneas oficiales de ayuda.
+RodiBot no solicita datos personales sensibles ni reemplaza la labor de orientadores o psicólogos. En casos delicados, siempre redirige al estudiante hacia adultos de confianza o líneas oficiales de ayuda (123 y 141 del ICBF).
 
 ---
 
@@ -76,6 +111,17 @@ RodiBot no solicita datos personales sensibles ni reemplaza la labor de orientad
 Estudiantes desarrolladores del proyecto  
 Institución Educativa Rodolfo Castro Castro  
 Participantes en la feria tecnológica del SENA – Valledupar, Colombia
+
+---
+
+## 🙌 Créditos
+
+Este proyecto fue desarrollado con el acompañamiento de docentes de la Institución Educativa Rodolfo Castro Castro y en articulación con el SENA.
+
+Agradecimientos especiales a:
+- Equipo de ACEIS por el respaldo técnico y visual
+- Estudiantes que participaron en las pruebas y encuestas
+- Docentes orientadores que validaron los flujos conversacionales
 
 ---
 
