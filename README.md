@@ -108,7 +108,6 @@ RodiBot no solicita datos personales sensibles ni reemplaza la labor de orientad
 
 **Andrés Zapata**  
 **Maira Torres**  
-Estudiantes desarrolladores del proyecto  
 Institución Educativa Rodolfo Castro Castro  
 Participantes en la feria tecnológica del SENA – Valledupar, Colombia
 
@@ -119,7 +118,6 @@ Participantes en la feria tecnológica del SENA – Valledupar, Colombia
 Este proyecto fue desarrollado con el acompañamiento de docentes de la Institución Educativa Rodolfo Castro Castro y en articulación con el SENA.
 
 Agradecimientos especiales a:
-- Equipo de ACEIS por el respaldo técnico y visual
 - Estudiantes que participaron en las pruebas y encuestas
 - Docentes orientadores que validaron los flujos conversacionales
 
